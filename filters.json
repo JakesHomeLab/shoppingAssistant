@@ -1,0 +1,22 @@
+{
+  "filterName": {
+    "JosABankDressShirts": {
+      "webLink": "https://www.josbank.com/c/dress-shirts/all-shirts#facet::&productBeginIndex::0&orderBy::0&pageView::grid&minPrice::&maxPrice::&pageSize::24&curPage::1&positionY::339&edgeCaseFacets::size,color,material,price,fit,pattern",
+      "scraper": "scrapers/josbank_dress_shirts.py",
+      "output": "products.js",
+      "filter": {
+        "Material": "Cotton",
+        "Size": "15 1/2 x 34",
+        "Fit": "Slim"
+      }
+    },
+    "IntelligentsiaCoffee": {
+      "webLink": "https://www.intelligentsia.com/collections/coffee",
+      "scraper": "scrapers/intelligentsia_coffee.py",
+      "output": "intelligentsia_products.js",
+      "filter": {
+        "CoffeeType": ["Blend", "Single Origin", "Special Selection", "Seasonal Blend"]
+      }
+    }
+  }
+}

@@ -1,0 +1,224 @@
+/* ── Reset & base ─────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f4f4f5;
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+
+/* ── Header ──────────────────────────────────────────────── */
+header {
+  background: #1a2744;
+  color: #fff;
+  padding: 1.25rem 2rem;
+}
+
+.header-inner h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.header-inner .subtitle {
+  font-size: 0.85rem;
+  opacity: 0.65;
+  margin-top: 0.2rem;
+}
+
+/* ── Main layout ─────────────────────────────────────────── */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+/* ── Filter nav ──────────────────────────────────────────── */
+.filter-nav {
+  display: flex;
+  gap: 0.25rem;
+  margin-top: 1rem;
+}
+
+.filter-nav-link {
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: rgba(255,255,255,0.7);
+  padding: 0.35rem 0.9rem;
+  border-radius: 6px;
+  transition: background 0.15s, color 0.15s;
+}
+
+.filter-nav-link:hover {
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+}
+
+.filter-nav-link.active {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+/* ── Search bar ──────────────────────────────────────────── */
+.search-bar {
+  margin-bottom: 1.5rem;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  border: 1.5px solid #c5cfe8;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+  color: #1a1a1a;
+  transition: border-color 0.15s;
+}
+
+.search-bar input:focus {
+  border-color: #1a2744;
+}
+
+/* ── Table ───────────────────────────────────────────────── */
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+thead {
+  background: #1a2744;
+  color: #fff;
+}
+
+thead th {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+tbody tr {
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.1s;
+}
+
+tbody tr:last-child { border-bottom: none; }
+tbody tr:hover { background: #f8f9fc; }
+
+tbody td {
+  padding: 0.9rem 1rem;
+  vertical-align: middle;
+  font-size: 0.9rem;
+}
+
+/* Image cell */
+.img-cell a {
+  display: inline-block;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #e8e8e8;
+  transition: box-shadow 0.15s;
+}
+
+.img-cell a:hover { box-shadow: 0 2px 10px rgba(0,0,0,0.15); }
+
+.img-cell img {
+  width: 70px;
+  height: 90px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Product name */
+.name-cell {
+  font-weight: 600;
+  max-width: 260px;
+}
+
+.name-cell .sku {
+  display: block;
+  font-size: 0.75rem;
+  color: #888;
+  font-weight: 400;
+  margin-top: 0.2rem;
+}
+
+.name-cell .flavor-notes {
+  display: block;
+  font-size: 0.75rem;
+  color: #7a6a5a;
+  font-weight: 400;
+  font-style: italic;
+  margin-top: 0.2rem;
+}
+
+/* Price */
+.price-cell {
+  font-weight: 700;
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.price-cell .original {
+  display: block;
+  font-size: 0.75rem;
+  color: #aaa;
+  font-weight: 400;
+  text-decoration: line-through;
+}
+
+.price-cell .sale { color: #c0392b; }
+
+/* Availability badge */
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge-in   { background: #d4edda; color: #155724; }
+.badge-low  { background: #fff3cd; color: #856404; }
+.badge-out  { background: #f8d7da; color: #721c24; }
+
+
+/* Filters cell */
+.filters-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.filter-chip {
+  display: inline-block;
+  background: #e8edf7;
+  color: #1a2744;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid #c5cfe8;
+  white-space: nowrap;
+}
+
+/* ── Disclaimer ──────────────────────────────────────────── */
+.disclaimer {
+  margin-top: 1rem;
+  font-size: 0.75rem;
+  color: #aaa;
+  text-align: center;
+}

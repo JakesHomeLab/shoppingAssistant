@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="90" viewBox="0 0 70 90">
+  <rect width="70" height="90" fill="#e8edf7" rx="4"/>
+  <!-- shirt icon -->
+  <g fill="none" stroke="#9aaad4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- collar left -->
+    <path d="M28 20 L35 30 L28 38"/>
+    <!-- collar right -->
+    <path d="M42 20 L35 30 L42 38"/>
+    <!-- shoulder/sleeve left -->
+    <path d="M28 20 L16 28 L18 42 L26 42 L26 70 L44 70 L44 42 L52 42 L54 28 L42 20"/>
+  </g>
+  <text x="35" y="82" font-family="sans-serif" font-size="7" fill="#9aaad4" text-anchor="middle">No Image</text>
+</svg>

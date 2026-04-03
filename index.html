@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Assistant — Jos. A. Bank Dress Shirts</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>Shopping Assistant</h1>
+      <p class="subtitle">Jos. A. Bank · Dress Shirts</p>
+    </div>
+    <nav class="filter-nav">
+      <a href="index.html" class="filter-nav-link active">Jos. A. Bank Dress Shirts</a>
+      <a href="intelligentsia.html" class="filter-nav-link">Intelligentsia Coffee</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="search-bar">
+      <input
+        type="search"
+        id="filter-input"
+        placeholder="Filter by product name…"
+        oninput="filterProducts(this.value)"
+      />
+    </div>
+
+    <div class="table-wrapper">
+      <table id="products-table">
+        <thead>
+          <tr>
+            <th>Image</th>
+            <th>Product Name</th>
+            <th>Price</th>
+            <th>Availability</th>
+            <th>Filters</th>
+          </tr>
+        </thead>
+        <tbody id="product-rows">
+          <!-- Populated by products.js -->
+        </tbody>
+      </table>
+    </div>
+
+    <p class="disclaimer">
+      * Product data is representative sample data. Prices and availability may differ from the live site.
+    </p>
+  </main>
+
+  <script src="products.js"></script>
+</body>
+</html>
